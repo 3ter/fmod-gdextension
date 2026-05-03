@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://m50n2i6dju06"]
+
+[ext_resource type="Script" uid="uid://dews624o48s0w" path="res://low_level_2D/test_node.gd" id="1_211gq"]
+
+[node name="TestNode" type="Node2D" unique_id=1690334726]
+script = ExtResource("1_211gq")
+
+[node name="FmodEventEmitter2D" type="FmodEventEmitter2D" parent="." unique_id=2123855684]
+event_name = "event:/UI/Okay"
+event_guid = "{92479e97-94c6-4564-9e33-efbeec59b34a}"

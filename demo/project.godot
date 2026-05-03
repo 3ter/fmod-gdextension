@@ -17,16 +17,21 @@ General/banks_path="res://assets/Banks"
 
 modules="org/godotengine/godot/FmodSingleton"
 
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
 [application]
 
 config/name="Fmod Demo"
 run/main_scene="res://low_level_2D/FmodScriptTest.tscn"
-config/features=PackedStringArray("4.5")
+config/features=PackedStringArray("4.6")
 config/icon="uid://cih2yjmtjoohg"
 
 [autoload]
 
 FmodManager="*res://addons/fmod/FmodManager.gd"
+AudioSingleton="*uid://dql28w1jydjsi"
 
 [dotnet]
 
@@ -158,6 +163,7 @@ engine_power_down={
 [physics]
 
 3d/default_gravity=98.0
+common/physics_interpolation=true
 
 [rendering]
 

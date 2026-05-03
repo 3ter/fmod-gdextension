@@ -1,4 +1,4 @@
-[gd_scene load_steps=13 format=3 uid="uid://cs8nm6h12whh1"]
+[gd_scene format=3 uid="uid://cs8nm6h12whh1"]
 
 [ext_resource type="Script" uid="uid://dn0b4rle1712" path="res://low_level_2D/FmodTest.gd" id="1_oc8v3"]
 [ext_resource type="Texture2D" uid="uid://qqnlquxquycf" path="res://icon.png" id="2_mamb7"]
@@ -9,6 +9,9 @@
 [ext_resource type="Script" uid="uid://rxnfus6cxfle" path="res://low_level_2D/EnterandLeave2.gd" id="7_6vajh"]
 [ext_resource type="Script" uid="uid://bd3konietc7md" path="res://low_level_2D/LangChooseButton.gd" id="8_f6f5a"]
 [ext_resource type="Script" uid="uid://cpd21piypux6c" path="res://low_level_2D/WelcomeButton.gd" id="9_jo4tj"]
+[ext_resource type="Script" uid="uid://8tlxj0k7mdh5" path="res://low_level_2D/button.gd" id="10_4sgov"]
+[ext_resource type="PackedScene" uid="uid://bkoge7n7d622b" path="res://low_level_2D/Parent.tscn" id="10_cr7lr"]
+[ext_resource type="Script" uid="uid://cfsqhfli3xmwq" path="res://low_level_2D/button_2.gd" id="11_sm34u"]
 
 [sub_resource type="RectangleShape2D" id="1"]
 size = Vector2(87.7038, 82.621)
@@ -20,19 +23,19 @@ size = Vector2(288.124, 291.966)
 [sub_resource type="RectangleShape2D" id="3"]
 size = Vector2(289.938, 284.96)
 
-[node name="FmodTest" type="Node2D"]
+[node name="FmodTest" type="Node2D" unique_id=245122813]
 script = ExtResource("1_oc8v3")
 
-[node name="Node2D" type="Node2D" parent="."]
+[node name="Node2D" type="Node2D" parent="." unique_id=1662403877]
 position = Vector2(691, 495)
 
-[node name="Emitter" type="Sprite2D" parent="Node2D"]
+[node name="Emitter" type="Sprite2D" parent="Node2D" unique_id=999132153]
 self_modulate = Color(0.988235, 0, 0, 1)
 position = Vector2(-3.05176e-05, 0)
 texture = ExtResource("2_mamb7")
 script = ExtResource("3_fx7d3")
 
-[node name="Label" type="Label" parent="Node2D"]
+[node name="Label" type="Label" parent="Node2D" unique_id=1416666302]
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -41,19 +44,19 @@ size_flags_stretch_ratio = 0.0
 text = "Press Space to pause/unpause
 Come closer to hear it"
 
-[node name="Listener" type="CharacterBody2D" parent="."]
+[node name="Listener" type="CharacterBody2D" parent="." unique_id=818165156]
 position = Vector2(500, 150)
 script = ExtResource("4_448uv")
 
-[node name="icon" type="Sprite2D" parent="Listener"]
+[node name="icon" type="Sprite2D" parent="Listener" unique_id=1008804126]
 position = Vector2(1.89996, 4.12415)
 texture = ExtResource("2_mamb7")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Listener"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Listener" unique_id=574990687]
 position = Vector2(0.440125, 0.440125)
 shape = SubResource("1")
 
-[node name="Label" type="Label" parent="Listener"]
+[node name="Label" type="Label" parent="Listener" unique_id=735586275]
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
@@ -62,69 +65,69 @@ size_flags_stretch_ratio = 0.0
 text = "Listener
 Kill it with K key!"
 
-[node name="SoundArea1" type="Area2D" parent="."]
+[node name="SoundArea1" type="Area2D" parent="." unique_id=784790299]
 position = Vector2(146.558, 148.68)
 script = ExtResource("5_85yno")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="SoundArea1"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SoundArea1" unique_id=701118089]
 shape = SubResource("2")
 
-[node name="icon" type="Sprite2D" parent="SoundArea1"]
+[node name="icon" type="Sprite2D" parent="SoundArea1" unique_id=2142349781]
 self_modulate = Color(0.113725, 0.823529, 0.317647, 1)
 z_index = -1
 scale = Vector2(3, 3)
 texture = ExtResource("2_mamb7")
 
-[node name="Label2" type="Label" parent="SoundArea1"]
+[node name="Label2" type="Label" parent="SoundArea1" unique_id=659955419]
 size_flags_stretch_ratio = 0.0
 text = "Files loaded as sounds.
 Played when entering and exiting this area.
 Several instances of the same sound can be played at the same time
 "
 
-[node name="SoundArea2" type="Area2D" parent="."]
+[node name="SoundArea2" type="Area2D" parent="." unique_id=1655558222]
 position = Vector2(948, 98)
 script = ExtResource("6_fyoq1")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="SoundArea2"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SoundArea2" unique_id=554956464]
 position = Vector2(52.8021, 45.8286)
 shape = SubResource("3")
 
-[node name="icon" type="Sprite2D" parent="SoundArea2"]
+[node name="icon" type="Sprite2D" parent="SoundArea2" unique_id=441178355]
 self_modulate = Color(0.0117647, 0.956863, 0.0156863, 1)
 z_index = -1
 position = Vector2(52.3218, 46.0544)
 scale = Vector2(3, 3)
 texture = ExtResource("2_mamb7")
 
-[node name="Label3" type="Label" parent="SoundArea2"]
+[node name="Label3" type="Label" parent="SoundArea2" unique_id=1890766990]
 size_flags_stretch_ratio = 0.0
 text = "Event is unpaused when entering 
 The color changes every beat"
 
-[node name="SoundArea3" type="Area2D" parent="."]
+[node name="SoundArea3" type="Area2D" parent="." unique_id=2051063714]
 position = Vector2(91.9974, 414.5)
 script = ExtResource("7_6vajh")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="SoundArea3"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SoundArea3" unique_id=1886223194]
 position = Vector2(52.8021, 45.8286)
 shape = SubResource("3")
 
-[node name="icon" type="Sprite2D" parent="SoundArea3"]
+[node name="icon" type="Sprite2D" parent="SoundArea3" unique_id=1926244102]
 self_modulate = Color(0.827451, 0.345098, 0.0941176, 1)
 z_index = -1
 position = Vector2(52.3218, 46.0544)
 scale = Vector2(3, 3)
 texture = ExtResource("2_mamb7")
 
-[node name="Label3" type="Label" parent="SoundArea3"]
+[node name="Label3" type="Label" parent="SoundArea3" unique_id=1720690366]
 size_flags_stretch_ratio = 0.0
 text = "File loaded as Music
 Start when entering
 Stop when exiting
 Only one instance of that music can be played "
 
-[node name="WelcomeOptionButton" type="OptionButton" parent="."]
+[node name="WelcomeOptionButton" type="OptionButton" parent="." unique_id=1074740829]
 offset_left = 918.0
 offset_top = 615.0
 offset_right = 986.0
@@ -138,7 +141,7 @@ popup/item_2/text = "JP"
 popup/item_2/id = 2
 script = ExtResource("8_f6f5a")
 
-[node name="WelcomeButton" type="Button" parent="."]
+[node name="WelcomeButton" type="Button" parent="." unique_id=624340588]
 offset_left = 987.0
 offset_top = 615.0
 offset_right = 1100.0
@@ -146,3 +149,25 @@ offset_bottom = 646.0
 text = "Say welcome"
 script = ExtResource("9_jo4tj")
 welcome_option_button_path = NodePath("../WelcomeOptionButton")
+
+[node name="Parent" parent="." unique_id=815725974 instance=ExtResource("10_cr7lr")]
+
+[node name="Button2" type="Button" parent="Parent" unique_id=1442845819]
+offset_left = 615.0
+offset_top = 33.0
+offset_right = 800.0
+offset_bottom = 70.8999
+text = "play() on new Node"
+script = ExtResource("11_sm34u")
+
+[node name="Button" type="Button" parent="Parent" unique_id=1397436195]
+offset_left = 388.9101
+offset_top = 34.100098
+offset_right = 573.9101
+offset_bottom = 72.0
+text = "play() on existing Node"
+script = ExtResource("10_4sgov")
+
+[connection signal="button_down" from="Parent/Button2" to="Parent/Button2" method="_on_button_down"]
+[connection signal="button_up" from="Parent/Button2" to="Parent/Button2" method="_on_button_up"]
+[connection signal="button_down" from="Parent/Button" to="Parent/Button" method="_on_button_down"]

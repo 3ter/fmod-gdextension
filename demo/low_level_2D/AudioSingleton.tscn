@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dql28w1jydjsi"]
+
+[node name="AudioSingleton" type="Node2D" unique_id=2003886647]
+
+[node name="FmodBankLoader" type="FmodBankLoader" parent="." unique_id=2059057556]
+bank_paths = ["res://assets/Banks/Master.strings.bank", "res://assets/Banks/Master.bank", "res://assets/Banks/SFX.bank", "res://assets/Banks/Music.bank"]
